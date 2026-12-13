@@ -58,9 +58,11 @@ if (loginForm) {
             message.textContent = data.message || "Login completed";
 
             if (response.ok) {
-                localStorage.setItem("token", data.token);
-                loginForm.reset();
-            }
+    localStorage.setItem("token", data.token);
+    loginForm.reset();
+
+    window.location.href = "tasks.html";
+}
 
         } catch (error) {
             console.error("API Error:", error);

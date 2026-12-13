@@ -98,3 +98,44 @@ footer {
         padding: 20px;
     }
 }
+
+.container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 25px;
+    font-family: Arial, sans-serif;
+}
+
+.container h1 {
+    text-align: center;
+}
+
+.task-form input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    box-sizing: border-box;
+}
+
+.container button {
+    padding: 10px 15px;
+    margin: 5px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background: #2563eb;
+    color: white;
+}
+
+.task {
+    padding: 15px;
+    margin-top: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.filters {
+    margin-top: 15px;
+    text-align: center;
+}
+

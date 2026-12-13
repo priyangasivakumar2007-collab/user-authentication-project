@@ -1,3 +1,4 @@
+
 const dns = require("dns");
 dns.setServers(["8.8.8.8", "1.1.1.1"]);
 
@@ -8,16 +9,18 @@ const mongoose = require("mongoose");
 const cors = require("cors");
 
 const app = express();
+exports.app = app;
 
 app.use(cors());
 app.use(express.json());
 
 // Authentication routes
 app.use("/api/auth", require("./routes/auth"));
+app.use("/api/tasks", require("./routes/taskRoutes"));
 
 // Test route
 app.get("/", (req, res) => {
-    res.send("User Authentication API is running");
+    res.send("Task Manager API is running");
 });
 
 // MongoDB connection

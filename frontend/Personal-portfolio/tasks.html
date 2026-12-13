@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>My Task Manager</h1>
+
+        <div class="task-form">
+            <input type="text" id="title" placeholder="Enter task title">
+            <input type="text" id="description" placeholder="Enter description">
+            <button onclick="addTask()">Add Task</button>
+        </div>
+
+        <div class="filters">
+            <button onclick="loadTasks('')">All Tasks</button>
+            <button onclick="loadTasks('Pending')">Pending</button>
+            <button onclick="loadTasks('Completed')">Completed</button>
+        </div>
+
+        <div id="taskList"></div>
+    </div>
+
+    <script src="tasks.js"></script>
+</body>
+</html>
