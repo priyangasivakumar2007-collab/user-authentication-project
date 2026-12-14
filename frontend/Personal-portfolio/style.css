@@ -3,28 +3,24 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
+    font-family: Arial, sans-serif;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
+    background: #f4f6f9;
     color: #333;
     line-height: 1.6;
 }
 
 header {
-    background-color: #172554;
+    background: #222;
     color: white;
-    padding: 30px;
     text-align: center;
+    padding: 25px;
 }
 
 header h1 {
-    font-size: 36px;
+    margin-bottom: 8px;
 }
 
 nav {
@@ -34,108 +30,60 @@ nav {
 nav a {
     color: white;
     text-decoration: none;
-    margin: 15px;
+    margin: 0 12px;
     font-weight: bold;
 }
 
 nav a:hover {
-    color: #93c5fd;
+    color: #00c8ff;
 }
 
 section {
-    background-color: white;
-    margin: 25px;
-    padding: 30px;
-    border-radius: 10px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 35px 8%;
 }
 
-h2 {
-    color: #172554;
-    margin-bottom: 15px;
+section h2 {
+    margin-bottom: 20px;
+    color: #222;
 }
 
 .card {
-    background-color: #e0e7ff;
+    background: white;
     padding: 20px;
     margin: 15px 0;
-    border-radius: 8px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
 
-.card h3 {
-    color: #172554;
-    margin-bottom: 8px;
+#product-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
 }
 
-#contact a {
-    color: #2563eb;
-    text-decoration: none;
+#product-list .card {
+    margin: 0;
 }
 
-#contact a:hover {
-    text-decoration: underline;
+#product-list .card h3 {
+    color: #0077cc;
+    margin-bottom: 10px;
 }
 
 footer {
-    background-color: #172554;
+    background: #222;
     color: white;
     text-align: center;
-    padding: 20px;
+    padding: 18px;
 }
 
 @media (max-width: 600px) {
-    header {
-        padding: 20px 10px;
-    }
-
     nav a {
         display: inline-block;
-        margin: 8px;
+        margin: 5px;
     }
 
     section {
-        margin: 12px;
-        padding: 20px;
+        padding: 25px 5%;
     }
 }
-
-.container {
-    max-width: 700px;
-    margin: 40px auto;
-    padding: 25px;
-    font-family: Arial, sans-serif;
-}
-
-.container h1 {
-    text-align: center;
-}
-
-.task-form input {
-    width: 100%;
-    padding: 12px;
-    margin: 8px 0;
-    box-sizing: border-box;
-}
-
-.container button {
-    padding: 10px 15px;
-    margin: 5px;
-    cursor: pointer;
-    border: none;
-    border-radius: 5px;
-    background: #2563eb;
-    color: white;
-}
-
-.task {
-    padding: 15px;
-    margin-top: 15px;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-}
-
-.filters {
-    margin-top: 15px;
-    text-align: center;
-}
-
